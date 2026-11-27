@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Страница-1" id="aw49ytlBUjFMzHdTHjv1">
-    <mxGraphModel dx="2276" dy="1695" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1838" dy="1512" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -58,16 +58,16 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="hFNt7uf9Uv0NqP67HEeu-24" parent="1" style="swimlane;startSize=0;dashed=1;dashPattern=8 8;rounded=0;" value="" vertex="1">
-          <mxGeometry height="180" width="200" x="-210" y="-980" as="geometry" />
+          <mxGeometry height="210" width="200" x="-210" y="-1040" as="geometry" />
         </mxCell>
-        <mxCell id="hFNt7uf9Uv0NqP67HEeu-2" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="1С Бухгалтерия&lt;div&gt;(файловый режим)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="130" x="40" y="70" as="geometry" />
+        <mxCell id="hFNt7uf9Uv0NqP67HEeu-2" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="1С Бухгалтерия&lt;div&gt;(файловый режим)&lt;/div&gt;&lt;div&gt;Меры защиты: шифрование БД, доступ по ролям, аудит&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="100" as="geometry" />
         </mxCell>
         <mxCell id="hFNt7uf9Uv0NqP67HEeu-25" parent="hFNt7uf9Uv0NqP67HEeu-24" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Внутренний контур: сервер 1С в офисе" vertex="1">
-          <mxGeometry height="60" width="200" y="120" as="geometry" />
+          <mxGeometry height="30" width="200" y="180" as="geometry" />
         </mxCell>
-        <mxCell id="hFNt7uf9Uv0NqP67HEeu-43" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="1С Торговля и склад&lt;div&gt;(файловый режим)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="130" x="40" y="20" as="geometry" />
+        <mxCell id="hFNt7uf9Uv0NqP67HEeu-43" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="1С Торговля и склад&lt;div&gt;(файловый режим)&lt;/div&gt;&lt;div&gt;Меры защиты: шифрование БД, доступ по ролям, аудит&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="20" y="20" as="geometry" />
         </mxCell>
         <mxCell id="hFNt7uf9Uv0NqP67HEeu-34" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Сверка с бухгалтерией" vertex="1">
           <mxGeometry height="80" width="80" x="-560" y="-860" as="geometry" />
@@ -89,7 +89,7 @@
             <mxPoint x="-90" y="-785.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="hFNt7uf9Uv0NqP67HEeu-39" connectable="0" parent="hFNt7uf9Uv0NqP67HEeu-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Данные бухгалтерского учёта" vertex="1">
+        <mxCell id="hFNt7uf9Uv0NqP67HEeu-39" connectable="0" parent="hFNt7uf9Uv0NqP67HEeu-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Данные бухгалтерского учёта&lt;div&gt;Меры защиты:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;контроль целостности&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.2209" y="-1" as="geometry">
             <mxPoint x="6" y="-5" as="offset" />
           </mxGeometry>

@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Страница-1" id="aw49ytlBUjFMzHdTHjv1">
-    <mxGraphModel dx="2037" dy="1595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2276" dy="1695" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -69,19 +69,19 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="hFNt7uf9Uv0NqP67HEeu-24" parent="1" style="swimlane;startSize=0;dashed=1;dashPattern=8 8;rounded=0;" value="" vertex="1">
-          <mxGeometry height="230" width="200" x="-210" y="-1090" as="geometry" />
+          <mxGeometry height="290" width="240" x="-240" y="-1020" as="geometry" />
         </mxCell>
-        <mxCell id="hFNt7uf9Uv0NqP67HEeu-2" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="RegistryByDate.xlsx&lt;div&gt;Реестр анализов за день&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="150" x="30" y="120" as="geometry" />
+        <mxCell id="hFNt7uf9Uv0NqP67HEeu-2" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="RegistryByDate.xlsx&lt;div&gt;Реестр анализов за день&lt;/div&gt;&lt;div&gt;Меры защиты: &lt;span style=&quot;background-color: transparent;&quot;&gt;шифрование &lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;AES-256, доступ по ролям, аудит&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="20" y="170" as="geometry" />
         </mxCell>
         <mxCell id="hFNt7uf9Uv0NqP67HEeu-25" parent="hFNt7uf9Uv0NqP67HEeu-24" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Внутренний контур: общий диск офиса&lt;div&gt;Доступен всем сотрудникам&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="200" y="170" as="geometry" />
+          <mxGeometry height="40" width="240" y="250" as="geometry" />
         </mxCell>
-        <mxCell id="hFNt7uf9Uv0NqP67HEeu-43" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="Папка пациента&amp;nbsp; Pacient-FIO-BD" vertex="1">
-          <mxGeometry height="30" width="150" x="30" y="70" as="geometry" />
+        <mxCell id="hFNt7uf9Uv0NqP67HEeu-43" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="Папка пациента&amp;nbsp; Pacient-FIO-BD&lt;div&gt;Меры: шифрование, доступ по ролям, аудит&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="20" y="100" as="geometry" />
         </mxCell>
-        <mxCell id="bystISiC5RMiMc2ZPXKy-2" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="Journal-Doctor-FIO.xlsx&lt;div&gt;Журнал записи врача&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="150" x="30" y="20" as="geometry" />
+        <mxCell id="bystISiC5RMiMc2ZPXKy-2" parent="hFNt7uf9Uv0NqP67HEeu-24" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" value="Journal-Doctor-FIO.xlsx&lt;div&gt;Журнал записи врача&lt;/div&gt;&lt;div&gt;Меры защиты:&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;шифрование &lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;AES-256, доступ по ролям, аудит&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="20" y="20" as="geometry" />
         </mxCell>
         <mxCell id="hFNt7uf9Uv0NqP67HEeu-34" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" value="Приём пациента" vertex="1">
           <mxGeometry height="80" width="80" x="-530" y="-930" as="geometry" />
@@ -145,9 +145,9 @@
             <mxPoint x="-690" y="-840" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="bystISiC5RMiMc2ZPXKy-14" connectable="0" parent="bystISiC5RMiMc2ZPXKy-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Результаты анализовза день&lt;div&gt;(excel-файл)&lt;/div&gt;" vertex="1">
+        <mxCell id="bystISiC5RMiMc2ZPXKy-14" connectable="0" parent="bystISiC5RMiMc2ZPXKy-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Результаты анализов за день&lt;div&gt;(excel-файл)&lt;/div&gt;&lt;div&gt;Меры защиты: доступ по API,&lt;/div&gt;&lt;div&gt;шифрование TLS,&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;токенизация&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.1954" y="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint y="20" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bystISiC5RMiMc2ZPXKy-15" edge="1" parent="1" source="bystISiC5RMiMc2ZPXKy-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="hFNt7uf9Uv0NqP67HEeu-43" value="">
@@ -158,7 +158,7 @@
         </mxCell>
         <mxCell id="bystISiC5RMiMc2ZPXKy-16" connectable="0" parent="bystISiC5RMiMc2ZPXKy-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Запись результата&lt;div&gt;анализа в медкарту&lt;/div&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.2225" y="-1" as="geometry">
-            <mxPoint x="-18" y="-21" as="offset" />
+            <mxPoint x="-3" y="-43" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="bystISiC5RMiMc2ZPXKy-18" edge="1" parent="1" source="bystISiC5RMiMc2ZPXKy-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="hFNt7uf9Uv0NqP67HEeu-2" value="">
